@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520">
+<rect width="960" height="520" fill="white"/>
+<text x="480.0" y="22" text-anchor="middle" font-size="16" font-family="sans-serif">next-token match (top-1) vs training step (Pythia-160m)</text>
+<text x="480.0" y="510" text-anchor="middle" font-size="13" font-family="sans-serif">training step</text>
+<text x="16" y="260.0" text-anchor="middle" font-size="13" font-family="sans-serif" transform="rotate(-90 16 260.0)">next-token match (top-1)</text>
+<line x1="70" y1="470.0" x2="930" y2="470.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="474.0" text-anchor="end" font-size="11" font-family="sans-serif">-0.018</text>
+<line x1="70" y1="398.3" x2="930" y2="398.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="402.3" text-anchor="end" font-size="11" font-family="sans-serif">0.142</text>
+<line x1="70" y1="326.7" x2="930" y2="326.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="330.7" text-anchor="end" font-size="11" font-family="sans-serif">0.303</text>
+<line x1="70" y1="255.0" x2="930" y2="255.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="259.0" text-anchor="end" font-size="11" font-family="sans-serif">0.464</text>
+<line x1="70" y1="183.3" x2="930" y2="183.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="187.3" text-anchor="end" font-size="11" font-family="sans-serif">0.625</text>
+<line x1="70" y1="111.7" x2="930" y2="111.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="115.7" text-anchor="end" font-size="11" font-family="sans-serif">0.785</text>
+<line x1="70" y1="40.0" x2="930" y2="40.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="44.0" text-anchor="end" font-size="11" font-family="sans-serif">0.946</text>
+<line x1="70.0" y1="40" x2="70.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="70.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">1</text>
+<line x1="213.3" y1="40" x2="213.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="213.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">7.23</text>
+<line x1="356.7" y1="40" x2="356.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="356.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">52.3</text>
+<line x1="500.0" y1="40" x2="500.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="500.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">378</text>
+<line x1="643.3" y1="40" x2="643.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="643.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">2735</text>
+<line x1="786.7" y1="40" x2="786.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="786.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">19775</text>
+<line x1="930.0" y1="40" x2="930.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="930.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">143000</text>
+<path d="M70.0 318.4 L70.0 318.4 L120.2 317.9 L170.4 318.7 L220.7 329.0 L270.9 69.7 L321.1 298.1 L371.3 79.3 L421.5 139.9 L471.7 215.5 L522.0 330.9 L570.5 364.5 L620.7 364.0 L670.9 372.3 L721.1 373.6 L771.3 379.2 L821.5 385.7 L871.8 386.6 L930.0 437.0 L872.9 386.9 L878.2 389.4 L883.2 387.4 L887.9 387.1 L892.3 392.3 L896.5 402.3 L900.4 404.9 L904.1 408.4 L907.6 413.7 L911.0 425.6 L914.2 424.6 L917.3 425.7 L920.3 437.2 L923.1 438.8 L925.8 440.3 L928.5 434.3" stroke="#1f77b4" stroke-width="1.8" fill="none"/><text x="70" y="54" font-size="11" font-family="sans-serif" fill="#1f77b4">next-token match (top-1)</text>
+</svg>

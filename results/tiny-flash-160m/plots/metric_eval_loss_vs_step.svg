@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520">
+<rect width="960" height="520" fill="white"/>
+<text x="480.0" y="22" text-anchor="middle" font-size="16" font-family="sans-serif">held-out eval loss (nats/tok) vs training step (Pythia-160m)</text>
+<text x="480.0" y="510" text-anchor="middle" font-size="13" font-family="sans-serif">training step</text>
+<text x="16" y="260.0" text-anchor="middle" font-size="13" font-family="sans-serif" transform="rotate(-90 16 260.0)">held-out eval loss (nats/tok)</text>
+<line x1="70" y1="470.0" x2="930" y2="470.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="474.0" text-anchor="end" font-size="11" font-family="sans-serif">4.076</text>
+<line x1="70" y1="398.3" x2="930" y2="398.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="402.3" text-anchor="end" font-size="11" font-family="sans-serif">5.309</text>
+<line x1="70" y1="326.7" x2="930" y2="326.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="330.7" text-anchor="end" font-size="11" font-family="sans-serif">6.542</text>
+<line x1="70" y1="255.0" x2="930" y2="255.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="259.0" text-anchor="end" font-size="11" font-family="sans-serif">7.774</text>
+<line x1="70" y1="183.3" x2="930" y2="183.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="187.3" text-anchor="end" font-size="11" font-family="sans-serif">9.007</text>
+<line x1="70" y1="111.7" x2="930" y2="111.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="115.7" text-anchor="end" font-size="11" font-family="sans-serif">10.240</text>
+<line x1="70" y1="40.0" x2="930" y2="40.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="44.0" text-anchor="end" font-size="11" font-family="sans-serif">11.473</text>
+<line x1="70.0" y1="40" x2="70.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="70.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">2500000</text>
+<line x1="213.3" y1="40" x2="213.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="213.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">4623278</text>
+<line x1="356.7" y1="40" x2="356.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="356.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">8549880</text>
+<line x1="500.0" y1="40" x2="500.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="500.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">15811388</text>
+<line x1="643.3" y1="40" x2="643.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="643.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">29240177</text>
+<line x1="786.7" y1="40" x2="786.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="786.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">54074187</text>
+<line x1="930.0" y1="40" x2="930.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="930.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">100000000</text>
+<path d="M70.0 69.7 L70.0 310.3 L231.6 340.5 L326.1 346.9 L393.2 357.4 L445.2 372.5 L487.7 375.0 L523.7 377.5 L554.8 384.4 L606.8 392.0 L649.3 394.5 L716.4 408.8 L768.4 414.7 L810.9 425.2 L846.8 430.2 L878.0 434.2 L905.4 434.6 L930.0 440.3" stroke="#1f77b4" stroke-width="1.8" fill="none"/><text x="70" y="54" font-size="11" font-family="sans-serif" fill="#1f77b4">held-out eval loss (nats/tok)</text>
+</svg>

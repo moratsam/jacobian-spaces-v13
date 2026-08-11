@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520">
+<rect width="960" height="520" fill="white"/>
+<text x="480.0" y="22" text-anchor="middle" font-size="16" font-family="sans-serif">kurtosis signal vs training step (Pythia-160m)</text>
+<text x="480.0" y="510" text-anchor="middle" font-size="13" font-family="sans-serif">training step</text>
+<text x="16" y="260.0" text-anchor="middle" font-size="13" font-family="sans-serif" transform="rotate(-90 16 260.0)">kurtosis signal</text>
+<line x1="70" y1="470.0" x2="930" y2="470.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="474.0" text-anchor="end" font-size="11" font-family="sans-serif">0.528</text>
+<line x1="70" y1="398.3" x2="930" y2="398.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="402.3" text-anchor="end" font-size="11" font-family="sans-serif">0.608</text>
+<line x1="70" y1="326.7" x2="930" y2="326.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="330.7" text-anchor="end" font-size="11" font-family="sans-serif">0.688</text>
+<line x1="70" y1="255.0" x2="930" y2="255.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="259.0" text-anchor="end" font-size="11" font-family="sans-serif">0.767</text>
+<line x1="70" y1="183.3" x2="930" y2="183.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="187.3" text-anchor="end" font-size="11" font-family="sans-serif">0.847</text>
+<line x1="70" y1="111.7" x2="930" y2="111.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="115.7" text-anchor="end" font-size="11" font-family="sans-serif">0.926</text>
+<line x1="70" y1="40.0" x2="930" y2="40.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="44.0" text-anchor="end" font-size="11" font-family="sans-serif">1.006</text>
+<line x1="70.0" y1="40" x2="70.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="70.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">40000</text>
+<line x1="213.3" y1="40" x2="213.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="213.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">83874</text>
+<line x1="356.7" y1="40" x2="356.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="356.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">175873</text>
+<line x1="500.0" y1="40" x2="500.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="500.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">368782</text>
+<line x1="643.3" y1="40" x2="643.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="643.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">773284</text>
+<line x1="786.7" y1="40" x2="786.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="786.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">1621471</text>
+<line x1="930.0" y1="40" x2="930.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="930.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">3400000</text>
+<path d="M70.0 69.7 L629.5 379.1 L758.2 333.7 L834.9 440.3 L889.6 398.9 L930.0 428.6" stroke="#1f77b4" stroke-width="1.8" fill="none"/><text x="70" y="54" font-size="11" font-family="sans-serif" fill="#1f77b4">kurtosis signal</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520">
+<rect width="960" height="520" fill="white"/>
+<text x="480.0" y="22" text-anchor="middle" font-size="16" font-family="sans-serif">gradient-pursuit occupancy (K) vs training step (Pythia-160m)</text>
+<text x="480.0" y="510" text-anchor="middle" font-size="13" font-family="sans-serif">training step</text>
+<text x="16" y="260.0" text-anchor="middle" font-size="13" font-family="sans-serif" transform="rotate(-90 16 260.0)">gradient-pursuit occupancy (K)</text>
+<line x1="70" y1="470.0" x2="930" y2="470.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="474.0" text-anchor="end" font-size="11" font-family="sans-serif">0.293</text>
+<line x1="70" y1="398.3" x2="930" y2="398.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="402.3" text-anchor="end" font-size="11" font-family="sans-serif">2.002</text>
+<line x1="70" y1="326.7" x2="930" y2="326.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="330.7" text-anchor="end" font-size="11" font-family="sans-serif">3.712</text>
+<line x1="70" y1="255.0" x2="930" y2="255.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="259.0" text-anchor="end" font-size="11" font-family="sans-serif">5.421</text>
+<line x1="70" y1="183.3" x2="930" y2="183.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="187.3" text-anchor="end" font-size="11" font-family="sans-serif">7.131</text>
+<line x1="70" y1="111.7" x2="930" y2="111.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="115.7" text-anchor="end" font-size="11" font-family="sans-serif">8.840</text>
+<line x1="70" y1="40.0" x2="930" y2="40.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="44.0" text-anchor="end" font-size="11" font-family="sans-serif">10.550</text>
+<line x1="70.0" y1="40" x2="70.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="70.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">1</text>
+<line x1="213.3" y1="40" x2="213.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="213.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">7.23</text>
+<line x1="356.7" y1="40" x2="356.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="356.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">52.3</text>
+<line x1="500.0" y1="40" x2="500.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="500.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">378</text>
+<line x1="643.3" y1="40" x2="643.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="643.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">2735</text>
+<line x1="786.7" y1="40" x2="786.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="786.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">19775</text>
+<line x1="930.0" y1="40" x2="930.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="930.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">143000</text>
+<path d="M70.0 419.4 L70.0 419.4 L120.2 417.8 L170.4 419.3 L220.7 409.0 L270.9 182.2 L321.1 69.7 L371.3 127.0 L421.5 133.0 L471.7 114.9 L522.0 144.5 L570.5 157.4 L620.7 199.0 L670.9 341.3 L721.1 347.9 L771.3 383.1 L821.5 390.1 L871.8 393.3 L930.0 438.1 L872.9 391.2 L878.2 391.6 L883.2 390.9 L887.9 393.1 L892.3 409.9 L896.5 425.7 L900.4 431.6 L904.1 433.4 L907.6 437.5 L911.0 436.9 L914.2 439.0 L917.3 432.7 L920.3 440.1 L923.1 439.1 L925.8 440.3 L928.5 440.0" stroke="#1f77b4" stroke-width="1.8" fill="none"/><text x="70" y="54" font-size="11" font-family="sans-serif" fill="#1f77b4">gradient-pursuit occupancy (K)</text>
+</svg>

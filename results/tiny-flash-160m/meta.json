@@ -1,0 +1,103 @@
+{
+  "hypothesis": "workspace crystallization (kurtosis, occupancy, autocorrelation of J-lens readouts) increases monotonically with training and may saturate before held-out loss",
+  "model": "/home/o/kias/jacobian-lens/exp0/ckpts-local/tiny-flash-160m",
+  "model_key": "tiny-flash-160m",
+  "model_notes": "From-scratch 125M GPT-2 trained on WikiText-103; dense early checkpoints (every 2.5-10M tokens) to locate the workspace flash in token space.",
+  "steps": [
+    {
+      "step": 0,
+      "revision": "ckpt-0"
+    },
+    {
+      "step": 2500000,
+      "revision": "ckpt-2500000"
+    },
+    {
+      "step": 5000000,
+      "revision": "ckpt-5000000"
+    },
+    {
+      "step": 7500000,
+      "revision": "ckpt-7500000"
+    },
+    {
+      "step": 10000000,
+      "revision": "ckpt-10000000"
+    },
+    {
+      "step": 12500000,
+      "revision": "ckpt-12500000"
+    },
+    {
+      "step": 15000000,
+      "revision": "ckpt-15000000"
+    },
+    {
+      "step": 17500000,
+      "revision": "ckpt-17500000"
+    },
+    {
+      "step": 20000000,
+      "revision": "ckpt-20000000"
+    },
+    {
+      "step": 25000000,
+      "revision": "ckpt-25000000"
+    },
+    {
+      "step": 30000000,
+      "revision": "ckpt-30000000"
+    },
+    {
+      "step": 40000000,
+      "revision": "ckpt-40000000"
+    },
+    {
+      "step": 50000000,
+      "revision": "ckpt-50000000"
+    },
+    {
+      "step": 60000000,
+      "revision": "ckpt-60000000"
+    },
+    {
+      "step": 70000000,
+      "revision": "ckpt-70000000"
+    },
+    {
+      "step": 80000000,
+      "revision": "ckpt-80000000"
+    },
+    {
+      "step": 90000000,
+      "revision": "ckpt-90000000"
+    },
+    {
+      "step": 100000000,
+      "revision": "ckpt-100000000"
+    }
+  ],
+  "corpus_source": "cache",
+  "n_fit_prompts": 48,
+  "n_eval_prompts": 16,
+  "fit_prompts_file": "/home/o/kias/jacobian-lens/exp0/data/fit_prompts.json",
+  "eval_prompts_file": "/home/o/kias/jacobian-lens/exp0/data/eval_prompts.json",
+  "target_layer": null,
+  "max_seq_len": 128,
+  "skip_first": 16,
+  "dim_batch": 32,
+  "control_vectors": 64,
+  "seed": 0,
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "workspace_layers": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "timestamp": "2026-08-04T13:06:51.689740+00:00"
+}

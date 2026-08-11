@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520">
+<rect width="960" height="520" fill="white"/>
+<text x="480.0" y="22" text-anchor="middle" font-size="16" font-family="sans-serif">gradient-pursuit occupancy vs held-out loss</text>
+<text x="480.0" y="510" text-anchor="middle" font-size="13" font-family="sans-serif">held-out eval loss (nats/tok)</text>
+<text x="16" y="260.0" text-anchor="middle" font-size="13" font-family="sans-serif" transform="rotate(-90 16 260.0)">gradient-pursuit occupancy</text>
+<line x1="70" y1="470.0" x2="930" y2="470.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="474.0" text-anchor="end" font-size="11" font-family="sans-serif">0.293</text>
+<line x1="70" y1="398.3" x2="930" y2="398.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="402.3" text-anchor="end" font-size="11" font-family="sans-serif">2.002</text>
+<line x1="70" y1="326.7" x2="930" y2="326.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="330.7" text-anchor="end" font-size="11" font-family="sans-serif">3.712</text>
+<line x1="70" y1="255.0" x2="930" y2="255.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="259.0" text-anchor="end" font-size="11" font-family="sans-serif">5.421</text>
+<line x1="70" y1="183.3" x2="930" y2="183.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="187.3" text-anchor="end" font-size="11" font-family="sans-serif">7.131</text>
+<line x1="70" y1="111.7" x2="930" y2="111.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="115.7" text-anchor="end" font-size="11" font-family="sans-serif">8.840</text>
+<line x1="70" y1="40.0" x2="930" y2="40.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="44.0" text-anchor="end" font-size="11" font-family="sans-serif">10.550</text>
+<line x1="70.0" y1="40" x2="70.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="70.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">3.72</text>
+<line x1="213.3" y1="40" x2="213.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="213.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">4.95</text>
+<line x1="356.7" y1="40" x2="356.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="356.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">6.18</text>
+<line x1="500.0" y1="40" x2="500.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="500.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">7.4</text>
+<line x1="643.3" y1="40" x2="643.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="643.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">8.63</text>
+<line x1="786.7" y1="40" x2="786.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="786.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">9.86</text>
+<line x1="930.0" y1="40" x2="930.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="930.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">11.1</text>
+<text x="930.0" y="413.4" text-anchor="middle" font-size="10" font-family="sans-serif" fill="#555">0</text>
+<text x="262.2" y="151.4" text-anchor="middle" font-size="10" font-family="sans-serif" fill="#555">1000</text>
+<text x="98.9" y="341.9" text-anchor="middle" font-size="10" font-family="sans-serif" fill="#555">8000</text>
+<text x="164.8" y="432.1" text-anchor="middle" font-size="10" font-family="sans-serif" fill="#555">143000</text>
+<circle cx="930.0" cy="419.4" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="930.0" cy="419.4" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="929.9" cy="417.8" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="925.0" cy="419.3" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="903.9" cy="409.0" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="853.2" cy="182.2" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="789.3" cy="69.7" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="709.7" cy="127.0" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="579.3" cy="133.0" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="497.2" cy="114.9" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="387.9" cy="144.5" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="262.2" cy="157.4" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="173.4" cy="199.0" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="120.9" cy="341.3" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="98.9" cy="347.9" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="84.5" cy="383.1" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="70.0" cy="390.1" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="72.0" cy="393.3" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="164.8" cy="438.1" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="74.1" cy="391.2" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="72.8" cy="391.6" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="76.6" cy="390.9" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="74.1" cy="393.1" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="79.3" cy="409.9" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="85.9" cy="425.7" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="90.7" cy="431.6" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="100.7" cy="433.4" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="100.4" cy="437.5" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="101.2" cy="436.9" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="118.1" cy="439.0" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="112.6" cy="432.7" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="157.3" cy="440.1" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="155.2" cy="439.1" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="159.0" cy="440.3" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<circle cx="155.4" cy="440.0" r="3.2" fill="#1f77b4" opacity="0.85"/>
+<text x="70" y="54" font-size="11" font-family="sans-serif" fill="#1f77b4">gradient-pursuit occupancy</text>
+</svg>

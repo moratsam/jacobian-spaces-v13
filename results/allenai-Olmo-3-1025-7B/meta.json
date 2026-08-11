@@ -1,0 +1,66 @@
+{
+  "hypothesis": "workspace crystallization (kurtosis, occupancy, autocorrelation of J-lens readouts) increases monotonically with training and may saturate before held-out loss",
+  "model": "allenai/Olmo-3-1025-7B",
+  "model_key": "olmo3-7b",
+  "model_notes": "allenai OLMo-3-1025-7B (2025, olmo3, 32x4096, untied 100k vocab); stage1 branches every 1000 steps; sampled at 6 points including the stage1-step0 random-init control.",
+  "steps": [
+    {
+      "step": 0,
+      "revision": "stage1-step0"
+    },
+    {
+      "step": 297000,
+      "revision": "stage1-step297000"
+    },
+    {
+      "step": 596000,
+      "revision": "stage1-step596000"
+    },
+    {
+      "step": 893000,
+      "revision": "stage1-step893000"
+    },
+    {
+      "step": 1193000,
+      "revision": "stage1-step1193000"
+    },
+    {
+      "step": 1413814,
+      "revision": "stage1-step1413814"
+    }
+  ],
+  "corpus_source": "cache",
+  "n_fit_prompts": 48,
+  "n_eval_prompts": 16,
+  "fit_prompts_file": "/home/o/kias/jacobian-lens/exp0/data/fit_prompts.json",
+  "eval_prompts_file": "/home/o/kias/jacobian-lens/exp0/data/eval_prompts.json",
+  "target_layer": null,
+  "max_seq_len": 128,
+  "skip_first": 16,
+  "dim_batch": 8,
+  "control_vectors": 64,
+  "seed": 0,
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "workspace_layers": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "timestamp": "2026-08-04T17:31:40.615663+00:00"
+}

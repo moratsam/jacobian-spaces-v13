@@ -1,0 +1,105 @@
+{
+  "hypothesis": "workspace crystallization (kurtosis, occupancy, autocorrelation of J-lens readouts) increases monotonically with training and may saturate before held-out loss",
+  "model": "EleutherAI/pythia-160m",
+  "steps": [
+    {
+      "step": 0,
+      "revision": "step0"
+    },
+    {
+      "step": 1,
+      "revision": "step1"
+    },
+    {
+      "step": 2,
+      "revision": "step2"
+    },
+    {
+      "step": 4,
+      "revision": "step4"
+    },
+    {
+      "step": 8,
+      "revision": "step8"
+    },
+    {
+      "step": 16,
+      "revision": "step16"
+    },
+    {
+      "step": 32,
+      "revision": "step32"
+    },
+    {
+      "step": 64,
+      "revision": "step64"
+    },
+    {
+      "step": 128,
+      "revision": "step128"
+    },
+    {
+      "step": 256,
+      "revision": "step256"
+    },
+    {
+      "step": 512,
+      "revision": "step512"
+    },
+    {
+      "step": 1000,
+      "revision": "step1000"
+    },
+    {
+      "step": 2000,
+      "revision": "step2000"
+    },
+    {
+      "step": 4000,
+      "revision": "step4000"
+    },
+    {
+      "step": 8000,
+      "revision": "step8000"
+    },
+    {
+      "step": 16000,
+      "revision": "step16000"
+    },
+    {
+      "step": 32000,
+      "revision": "step32000"
+    },
+    {
+      "step": 64000,
+      "revision": "step64000"
+    },
+    {
+      "step": 143000,
+      "revision": "step143000"
+    }
+  ],
+  "corpus_source": "cache",
+  "n_fit_prompts": 48,
+  "n_eval_prompts": 16,
+  "fit_prompts_file": "/home/o/kias/jacobian-lens/exp0/data/fit_prompts.json",
+  "eval_prompts_file": "/home/o/kias/jacobian-lens/exp0/data/eval_prompts.json",
+  "target_layer": null,
+  "max_seq_len": 128,
+  "skip_first": 16,
+  "dim_batch": 64,
+  "control_vectors": 64,
+  "seed": 0,
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "workspace_layers": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "timestamp": "2026-08-04T09:35:10.091176+00:00"
+}

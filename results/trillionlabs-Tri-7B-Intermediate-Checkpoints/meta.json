@@ -1,0 +1,62 @@
+{
+  "hypothesis": "workspace crystallization (kurtosis, occupancy, autocorrelation of J-lens readouts) increases monotonically with training and may saturate before held-out loss",
+  "model": "trillionlabs/Tri-7B-Intermediate-Checkpoints",
+  "model_key": "trillabs-7b",
+  "model_notes": "TrillionLabs Tri-7B (2025, Llama, en/ko/ja); branches every 80k steps (~160B tokens); sampled at 5 points over ~240B-2.3T tokens.",
+  "steps": [
+    {
+      "step": 120000,
+      "revision": "0000120000"
+    },
+    {
+      "step": 360000,
+      "revision": "0000360000"
+    },
+    {
+      "step": 600000,
+      "revision": "0000600000"
+    },
+    {
+      "step": 840000,
+      "revision": "0000840000"
+    },
+    {
+      "step": 1160000,
+      "revision": "0001160000"
+    }
+  ],
+  "corpus_source": "cache",
+  "n_fit_prompts": 48,
+  "n_eval_prompts": 16,
+  "fit_prompts_file": "/home/o/kias/jacobian-lens/exp0/data/fit_prompts.json",
+  "eval_prompts_file": "/home/o/kias/jacobian-lens/exp0/data/eval_prompts.json",
+  "target_layer": null,
+  "max_seq_len": 128,
+  "skip_first": 16,
+  "dim_batch": 8,
+  "control_vectors": 64,
+  "seed": 0,
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "workspace_layers": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "timestamp": "2026-08-04T14:54:52.346621+00:00"
+}

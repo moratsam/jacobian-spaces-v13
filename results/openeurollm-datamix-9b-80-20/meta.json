@@ -1,0 +1,66 @@
+{
+  "hypothesis": "workspace crystallization (kurtosis, occupancy, autocorrelation of J-lens readouts) increases monotonically with training and may saturate before held-out loss",
+  "model": "openeurollm/datamix-9b-80-20",
+  "model_key": "datamix-9b",
+  "model_notes": "OpenEuroLLM datamix-9b-80-20 (2026, Llama, 32x4096, tied 262k vocab); branches every 10k steps; sampled at 6 points over the run.",
+  "steps": [
+    {
+      "step": 10000,
+      "revision": "iter_0010000"
+    },
+    {
+      "step": 200000,
+      "revision": "iter_0200000"
+    },
+    {
+      "step": 400000,
+      "revision": "iter_0400000"
+    },
+    {
+      "step": 600000,
+      "revision": "iter_0600000"
+    },
+    {
+      "step": 800000,
+      "revision": "iter_0800000"
+    },
+    {
+      "step": 950000,
+      "revision": "iter_0950000"
+    }
+  ],
+  "corpus_source": "cache",
+  "n_fit_prompts": 48,
+  "n_eval_prompts": 16,
+  "fit_prompts_file": "/home/o/kias/jacobian-lens/exp0/data/fit_prompts.json",
+  "eval_prompts_file": "/home/o/kias/jacobian-lens/exp0/data/eval_prompts.json",
+  "target_layer": null,
+  "max_seq_len": 128,
+  "skip_first": 16,
+  "dim_batch": 8,
+  "control_vectors": 64,
+  "seed": 0,
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "workspace_layers": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "timestamp": "2026-08-04T22:16:24.458368+00:00"
+}

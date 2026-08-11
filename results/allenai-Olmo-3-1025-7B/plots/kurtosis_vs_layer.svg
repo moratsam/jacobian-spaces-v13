@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520">
+<rect width="960" height="520" fill="white"/>
+<text x="480.0" y="22" text-anchor="middle" font-size="16" font-family="sans-serif">J-lens readout kurtosis (signal vs random-direction control) by layer</text>
+<text x="480.0" y="510" text-anchor="middle" font-size="13" font-family="sans-serif">layer</text>
+<text x="16" y="260.0" text-anchor="middle" font-size="13" font-family="sans-serif" transform="rotate(-90 16 260.0)">excess kurtosis (signal)</text>
+<line x1="70" y1="470.0" x2="930" y2="470.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="474.0" text-anchor="end" font-size="11" font-family="sans-serif">-0.370</text>
+<line x1="70" y1="398.3" x2="930" y2="398.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="402.3" text-anchor="end" font-size="11" font-family="sans-serif">0.026</text>
+<line x1="70" y1="326.7" x2="930" y2="326.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="330.7" text-anchor="end" font-size="11" font-family="sans-serif">0.421</text>
+<line x1="70" y1="255.0" x2="930" y2="255.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="259.0" text-anchor="end" font-size="11" font-family="sans-serif">0.817</text>
+<line x1="70" y1="183.3" x2="930" y2="183.3" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="187.3" text-anchor="end" font-size="11" font-family="sans-serif">1.213</text>
+<line x1="70" y1="111.7" x2="930" y2="111.7" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="115.7" text-anchor="end" font-size="11" font-family="sans-serif">1.608</text>
+<line x1="70" y1="40.0" x2="930" y2="40.0" stroke="#e8e8e8" stroke-width="1"/><text x="64" y="44.0" text-anchor="end" font-size="11" font-family="sans-serif">2.004</text>
+<line x1="70.0" y1="40" x2="70.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="70.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">11</text>
+<line x1="213.3" y1="40" x2="213.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="213.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">13.8</text>
+<line x1="356.7" y1="40" x2="356.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="356.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">16.7</text>
+<line x1="500.0" y1="40" x2="500.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="500.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">19.5</text>
+<line x1="643.3" y1="40" x2="643.3" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="643.3" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">22.3</text>
+<line x1="786.7" y1="40" x2="786.7" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="786.7" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">25.2</text>
+<line x1="930.0" y1="40" x2="930.0" y2="470" stroke="#e8e8e8" stroke-width="1"/><text x="930.0" y="486" text-anchor="middle" font-size="11" font-family="sans-serif">28</text>
+<path d="M70.0 403.7 L120.6 402.5 L171.2 403.3 L221.8 403.1 L272.4 403.5 L322.9 403.2 L373.5 402.9 L424.1 403.0 L474.7 403.4 L525.3 403.6 L575.9 402.8 L626.5 403.0 L677.1 402.7 L727.6 402.9 L778.2 403.1 L828.8 402.8 L879.4 403.1 L930.0 403.0" stroke="#1f77b4" stroke-width="1.8" fill="none"/><text x="70" y="54" font-size="11" font-family="sans-serif" fill="#1f77b4">0</text>
+<path d="M70.0 340.6 L120.6 337.2 L171.2 329.9 L221.8 333.4 L272.4 324.8 L322.9 312.5 L373.5 295.9 L424.1 276.4 L474.7 251.5 L525.3 217.8 L575.9 175.1 L626.5 127.5 L677.1 95.4 L727.6 83.3 L778.2 69.7 L828.8 77.0 L879.4 99.5 L930.0 137.8" stroke="#ff7f0e" stroke-width="1.8" fill="none"/><text x="70" y="68" font-size="11" font-family="sans-serif" fill="#ff7f0e">297000</text>
+<path d="M70.0 354.6 L120.6 348.9 L171.2 352.9 L221.8 355.1 L272.4 334.3 L322.9 325.8 L373.5 300.7 L424.1 287.4 L474.7 276.2 L525.3 243.7 L575.9 202.0 L626.5 152.7 L677.1 121.7 L727.6 115.5 L778.2 102.7 L828.8 116.4 L879.4 150.9 L930.0 180.7" stroke="#2ca02c" stroke-width="1.8" fill="none"/><text x="70" y="82" font-size="11" font-family="sans-serif" fill="#2ca02c">596000</text>
+<path d="M70.0 440.3 L120.6 380.4 L171.2 360.9 L221.8 372.5 L272.4 340.3 L322.9 329.6 L373.5 314.9 L424.1 300.8 L474.7 286.1 L525.3 260.3 L575.9 223.2 L626.5 171.1 L677.1 143.1 L727.6 135.8 L778.2 130.3 L828.8 137.7 L879.4 179.4 L930.0 202.1" stroke="#d62728" stroke-width="1.8" fill="none"/><text x="70" y="96" font-size="11" font-family="sans-serif" fill="#d62728">893000</text>
+<path d="M70.0 414.9 L120.6 386.7 L171.2 369.4 L221.8 382.7 L272.4 343.1 L322.9 340.4 L373.5 323.4 L424.1 313.2 L474.7 293.5 L525.3 276.0 L575.9 242.0 L626.5 191.2 L677.1 162.2 L727.6 158.2 L778.2 148.3 L828.8 154.8 L879.4 196.0 L930.0 211.9" stroke="#9467bd" stroke-width="1.8" fill="none"/><text x="70" y="110" font-size="11" font-family="sans-serif" fill="#9467bd">1193000</text>
+<path d="M70.0 381.1 L120.6 391.0 L171.2 382.3 L221.8 400.5 L272.4 352.5 L322.9 349.2 L373.5 328.2 L424.1 317.2 L474.7 302.7 L525.3 282.9 L575.9 245.3 L626.5 190.8 L677.1 157.9 L727.6 147.3 L778.2 135.9 L828.8 143.9 L879.4 184.0 L930.0 195.9" stroke="#8c564b" stroke-width="1.8" fill="none"/><text x="70" y="124" font-size="11" font-family="sans-serif" fill="#8c564b">1413814</text>
+</svg>

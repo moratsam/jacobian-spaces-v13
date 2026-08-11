@@ -1,0 +1,16 @@
+# Generated artifacts that are large and/or re-creatable. Model checkpoints,
+# fitted lenses, and the from-scratch training run are intentionally NOT
+# committed: lenses/ and ckpts/ are tens of GB, ckpts-local/ holds the tiny
+# GPT-2 training run (~4 GB). results/ and data/ (the corpus split) ARE
+# committed so the study's outputs are reproducible from the repo alone.
+lenses/
+ckpts/
+ckpts-local/
+
+# Python noise
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
