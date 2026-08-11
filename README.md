@@ -950,7 +950,8 @@ Pythia sweep with `--workers 8` runs in a few minutes.
 | `adaptive_band.py` | Per-checkpoint workspace-band re-estimation and re-aggregation |
 | `plot.py` | Charts (matplotlib if present, else built-in SVG) |
 | `run_all.sh` | One-command driver |
-| `lenses/ ckpts/ results/<model>/ data/ ckpts-local/` | Generated artifacts (git-ignored; all namespaced per model) |
+| `lenses/ ckpts/ ckpts-local/` | Large generated artifacts (git-ignored; tens of GB; regenerable via the scripts) |
+| `results/<model>/ data/` | Committed outputs (per-model tables, plots, curves, adaptive bands; cached corpus split) |
 
 ## 9. Limitations
 
